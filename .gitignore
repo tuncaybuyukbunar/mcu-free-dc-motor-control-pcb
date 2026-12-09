@@ -1,0 +1,12 @@
+# KiCad lock, backup, and temporary files
+*.lck
+~*.lck
+*-backups/
+*.kicad_prl
+fp-info-cache
+.history/
+*.bak
+*.pdsbak
+*.workspace
+.DS_Store
+Thumbs.db
